@@ -1,0 +1,36 @@
+{
+  "name": "ffmux",
+  "version": "0.1.0",
+  "description": "Basic RESTful Express service to render composite videos with FFmpeg (single job at a time)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "download-fonts": "node scripts/download-fonts.js"
+  },
+  "keywords": [
+    "ffmpeg",
+    "express",
+    "video",
+    "render",
+    "rest"
+  ],
+  "author": "",
+  "license": "GPL-3.0",
+  "type": "module",
+  "dependencies": {
+    "express": "4.19.2",
+    "ffmpeg-static": "5.1.0",
+    "ffprobe-static": "^3.1.0",
+    "fluent-ffmpeg": "2.1.2",
+    "fs-extra": "11.2.0",
+    "multer": "1.4.5-lts.1",
+    "uuid": "9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
